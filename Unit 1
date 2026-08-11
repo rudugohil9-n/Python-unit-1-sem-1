@@ -1,0 +1,159 @@
+que 1
+ans=print("hello world")
+
+que2
+ans=
+name=input("enter your name")
+print(name)
+
+que 3
+ans=
+name=input("enter the name")
+print("hello",name)
+
+que 4
+ans=
+name="rudraxi"
+age= 17
+city="ahemdabad"
+
+print("name:",name)
+print("age:",age)
+print("city:",city)
+
+que 5
+ans=
+n=input("enter a number")
+print(n)
+
+que 6
+ans=
+a=input("enter first value")
+b=input("enter second value")
+c=input("enter third value")
+
+print(a)
+print(b)
+print(c)
+
+que 7
+ans=
+n =float(input("enter the number"))
+print(n)
+
+que 8
+ans=
+a=int(input("enter the first number"))
+b=int(input("enter the second number"))
+
+print("addition:",a+b)
+print("subtraction:",a-b)
+print("multiplecation:",a*b)
+print("division:",a/b)
+
+que 9 
+ans=
+a=int(input("enter the first number"))
+b=int(input("enter the second number"))
+
+print("quotient:",a//b)
+print("remainder:",a%b)
+
+que 10
+ans=
+n=input("enter a string")
+print(n,n,n)
+
+que 11
+ans=
+r=float(input("enter radius"))
+area=3.14*r*r
+print("area of circle =", area)
+
+que12
+ans=
+l=int(input("enter length"))
+b=int(input("enter breadth"))
+area=l*b
+print("area of rectangle=",area)
+
+que 13
+ans=
+l=int(input("enter length"))
+b=int(input("enter bredth"))
+h=int(input("enter height"))
+
+volume= l*b*h
+
+print("volume of cube=",volume)
+
+que 13
+ans=
+l=int(input("enter length"))
+b=int(input("enter breadth"))
+
+area=(l*b)/2
+
+print("area of triangle=",area)
+
+que 14
+ans=
+p=int(input("enter principal amount"))
+r=int(input("enter rate of intrest"))
+n=int(input("enter time"))
+
+si=(p*r*n)/100
+print("simple interest=",si)
+
+que 15
+ans=
+meter=int(input("enter meter"))
+
+kilometer=meter/1000
+
+print("kilometer=",kilometer)
+
+que 16
+ans=
+f=int(input("enter temperature in fahrenheinta"))
+
+c=(f-32)/1.8
+
+print("tempatire in celsius=",c)
+
+que 17
+ans=
+a=int(input("enter first number"))
+b=int(input("enter secound number"))
+
+print(a>b)
+
+que 18
+ans=
+a=int(input("enter first number"))
+b=int(input("enter secound number"))
+
+print("minimum=",min(a,b))
+print("maximum=",max(a,b))
+
+que 19
+ans=
+a=int(input("enter first number"))
+b=int(input("enter second number"))
+
+print("and=",a&b)
+print("or=",a|b)
+
+que 22
+ans=
+n=int(input("enter a number"))
+
+print(n%2==0)
+
+que 23
+ans=
+n=int(input("enter a number"))
+
+print("binary=",bin(n))
+print("octal=",oct(n))
+print("hexadecimal=",hex(n))
